@@ -1,0 +1,1157 @@
+[
+  {
+    "name": "Famous Star Burger",
+    "description": "Classic charbroiled burger with fresh toppings.",
+    "price": "$5.49",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Beast Burger",
+    "description": "A stacked burger with crispy bacon and cheese.",
+    "price": "$6.99",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Natural-Cut French Fries",
+    "description": "Golden, lightly salted fries.",
+    "price": "$2.49",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Coca-Cola",
+    "description": "Chilled, fizzy cola served over ice.",
+    "price": "$1.99",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Bread Omelet",
+    "description": "Fluffy egg and cheese breakfast sandwich.",
+    "price": "$4.49",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Fresh Brewed Coffee",
+    "description": "Hot coffee, freshly brewed.",
+    "price": "$1.79",
+    "image": "assets/menu-coffee.jpg",
+    "available": true
+  },
+  {
+    "name": "Iced Coffee",
+    "description": "Smooth coffee served chilled over ice.",
+    "price": "$2.99",
+    "image": "assets/menu-coffee.jpg",
+    "available": true
+  },
+  {
+    "name": "Ice Cream Shake",
+    "description": "Creamy vanilla shake topped with whipped cream.",
+    "price": "$3.99",
+    "image": "assets/menu-vanilla-shake.jpg",
+    "available": true
+  },
+  {
+    "name": "Crispy Chicken Tenders",
+    "description": "Golden, crunchy chicken tenders.",
+    "price": "$5.49",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "Fried Apple Pie",
+    "description": "Flaky pastry with warm apple filling.",
+    "price": "$1.99",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "Crispy Curls",
+    "description": "Seasoned, crispy curly potato fries.",
+    "price": "$2.79",
+    "image": "assets/menu-crispy-curls.jpg",
+    "available": true
+  },
+  {
+    "name": "Crispy Chicken Sandwich",
+    "description": "Crispy chicken with lettuce on a soft bun.",
+    "price": "$5.99",
+    "image": "assets/menu-chicken-sandwich.jpg",
+    "available": true
+  },
+  {
+    "name": "Cinnamon Roll",
+    "description": "Warm cinnamon pastry with sweet icing.",
+    "price": "$2.49",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "Chocolate Shake",
+    "description": "Rich chocolate shake, served chilled.",
+    "price": "$3.99",
+    "image": "assets/menu-vanilla-shake.jpg",
+    "available": true
+  },
+  {
+    "name": "Breakfast Biscuit",
+    "description": "Fluffy biscuit with egg and sausage.",
+    "price": "$3.99",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Flame-Grilled Steak Biscuit Combo",
+    "description": "800 - 1610 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Flame-Grilled Steak Breakfast Bowl",
+    "description": "530 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "S'mores Iced Coffee",
+    "description": "270 - 430 cals",
+    "price": "View item details",
+    "image": "assets/menu-coffee.jpg",
+    "available": true
+  },
+  {
+    "name": "S'mores Fried Pie",
+    "description": "380 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "Bubba Wallace Diecast 1/64 Collectible Car",
+    "description": "0 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "12 Bacon, Egg & Cheese Biscuits",
+    "description": "6040 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "12 Sausage Biscuits",
+    "description": "6310 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Flame-Grilled Steak Frisco",
+    "description": "670 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "S’mores Hand-Scooped Ice Cream Shake™",
+    "description": "910 cals",
+    "price": "View item details",
+    "image": "assets/menu-vanilla-shake.jpg",
+    "available": true
+  },
+  {
+    "name": "Hand-Breaded Chicken Tenders™ Boxes",
+    "description": "880 - 1760 cals",
+    "price": "View item details",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "BLT Hand-Breaded Chicken Sandwich Combo",
+    "description": "940 - 1660 cals",
+    "price": "View item details",
+    "image": "assets/menu-chicken-sandwich.jpg",
+    "available": true
+  },
+  {
+    "name": "Jumbo Chili Dog",
+    "description": "410 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Chili Cheese Fries",
+    "description": "400 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Flame-Grilled Steak Breakfast Burrito Combo",
+    "description": "930 - 1740 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Flame-Grilled Steak Breakfast Bowl Combo",
+    "description": "770 - 1580 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Super Bacon Biscuit Combo",
+    "description": "890 - 1700 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Super Sausage Biscuit Combo",
+    "description": "1170 - 1980 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Hand-Breaded Chicken Biscuit Combo",
+    "description": "960 - 1240 cals",
+    "price": "View item details",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Egg & Cheese Biscuit Combo",
+    "description": "770 - 1580 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Sausage & Egg Biscuit Combo",
+    "description": "940 - 1750 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Monster Biscuit® Combo",
+    "description": "1060 - 1870 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Loaded Omelet Biscuit Combo",
+    "description": "830 - 1640 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Smoked Sausage, Egg & Cheese Biscuit Combo",
+    "description": "950 - 1760 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Country Fried Steak Biscuit Combo",
+    "description": "890 - 1700 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Country Ham Biscuit Combo",
+    "description": "750 - 1560 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Spicy Hand-Breaded Chicken Biscuit Combo",
+    "description": "860 - 1670 cals",
+    "price": "View item details",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "Frisco Breakfast Sandwich® with Ham Combo",
+    "description": "730 - 1540 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Frisco Breakfast Sandwich® with Bacon Combo",
+    "description": "730 - 1540 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Frisco Breakfast Sandwich® with Sausage Combo",
+    "description": "730 - 1540 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Pork Chop 'N' Gravy Biscuit Combo",
+    "description": "790 - 1600 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Biscuit 'N' Gravy™ Combo",
+    "description": "840 - 1650 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Biscuit 'N' Gravy Combo",
+    "description": "1240 - 2050 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Sausage Biscuit Combo",
+    "description": "870 - 1680 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Smoked Sausage Biscuit Combo",
+    "description": "840 - 1650 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Homestyle Loaded Breakfast Burrito Combo",
+    "description": "1050 - 1860 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Homestyle Sausage, Egg & Cheese Breakfast Burrito Combo",
+    "description": "1170 - 1980 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Flame-Grilled Steak Biscuit",
+    "description": "560 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Super Bacon Biscuit",
+    "description": "650 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Super Sausage Biscuit",
+    "description": "930 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Hand-Breaded Chicken Biscuit",
+    "description": "610 cals",
+    "price": "View item details",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Egg & Cheese Biscuit",
+    "description": "530 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Sausage & Egg Biscuit",
+    "description": "740 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Loaded Omelet Biscuit",
+    "description": "590 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Smoked Sausage, Egg & Cheese Biscuit",
+    "description": "710 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Country Fried Steak Biscuit",
+    "description": "650 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Country Ham Biscuit",
+    "description": "410 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Spicy Hand-Breaded Chicken Biscuit",
+    "description": "620 cals",
+    "price": "View item details",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "Pork Chop 'N' Gravy Biscuit",
+    "description": "550 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Biscuit 'N' Gravy™",
+    "description": "500 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Biscuit 'N' Gravy",
+    "description": "1000 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Sausage Biscuit",
+    "description": "630 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Smoked Sausage Biscuit",
+    "description": "600 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Monster Biscuit®",
+    "description": "820 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Flame-Grilled Steak Breakfast Burrito",
+    "description": "690 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Frisco Breakfast Sandwich®",
+    "description": "490 - 630 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Homestyle Sausage, Egg & Cheese Breakfast Burrito",
+    "description": "930 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Homestyle Loaded Breakfast Burrito",
+    "description": "810 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Hardee Breakfast Platter®",
+    "description": "970 - 1170 cals",
+    "price": "View item details",
+    "image": "assets/menu-coffee.jpg",
+    "available": true
+  },
+  {
+    "name": "Super Star® Combo",
+    "description": "1110 - 1830 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Famous Star® Combo",
+    "description": "850 - 1570 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Hardee's Frisco® Combo",
+    "description": "1320 - 2040 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Hardee's Frisco® Combo",
+    "description": "1040 - 1760 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Monster Burger® Combo",
+    "description": "1310 - 2030 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Bacon Cheeseburger Combo",
+    "description": "1210 - 1930 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Cheeseburger Combo",
+    "description": "940 - 1660 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Mushroom & Swiss Combo",
+    "description": "1160 - 1880 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Mushroom & Swiss Combo",
+    "description": "880 - 1600 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Big Cheeseburger Combo",
+    "description": "1090 - 1810 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Big Cheeseburger Combo",
+    "description": "820 - 1540 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Flame-Grilled Steak Frisco Combo",
+    "description": "970 - 1690 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Jumbo Chili Dog Combo",
+    "description": "710 - 1430 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Hand-Breaded Chicken Sandwich Combo",
+    "description": "860 - 1580 cals",
+    "price": "View item details",
+    "image": "assets/menu-chicken-sandwich.jpg",
+    "available": true
+  },
+  {
+    "name": "Nashville Hot Hand-Breaded Chicken Sandwich Combo",
+    "description": "870 - 1590 cals",
+    "price": "View item details",
+    "image": "assets/menu-chicken-sandwich.jpg",
+    "available": true
+  },
+  {
+    "name": "3 Piece - Hand-Breaded Chicken Tenders™ Combo",
+    "description": "560 - 1280 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "3 Piece - Spicy Hand-Breaded Chicken Tenders Combo",
+    "description": "560 - 1280 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "5 Piece - Hand-Breaded Chicken Tenders™ Combo",
+    "description": "740 - 1460 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "5 Piece - Spicy Hand-Breaded Chicken Tenders Combo",
+    "description": "740 - 1460 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "Big Hot Ham 'N' Cheese™ Combo",
+    "description": "750 - 1470 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Original Hot Ham 'N' Cheese™ Combo",
+    "description": "660 - 1380 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Two Tender Wraps Combo",
+    "description": "860 - 1700 cals",
+    "price": "View item details",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "Original Roast Beef Sandwich Combo",
+    "description": "830 - 1550 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Big Roast Beef Combo",
+    "description": "830 - 1550 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Monster Roast Beef Combo",
+    "description": "1060 - 1780 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Super Star®",
+    "description": "850 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Famous Star®",
+    "description": "580 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Hardee's Frisco®",
+    "description": "1020 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Hardee's Frisco®",
+    "description": "740 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Monster Burger®",
+    "description": "1010 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Bacon Cheeseburger",
+    "description": "910 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Cheeseburger",
+    "description": "640 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Mushroom & Swiss",
+    "description": "860 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Mushroom & Swiss",
+    "description": "580 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Big Cheeseburger",
+    "description": "790 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Big Cheeseburger",
+    "description": "520 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Hand-Breaded Chicken Sandwich",
+    "description": "560 cals",
+    "price": "View item details",
+    "image": "assets/menu-chicken-sandwich.jpg",
+    "available": true
+  },
+  {
+    "name": "Nashville Hot Hand-Breaded Chicken Sandwich",
+    "description": "570 cals",
+    "price": "View item details",
+    "image": "assets/menu-chicken-sandwich.jpg",
+    "available": true
+  },
+  {
+    "name": "BLT Hand-Breaded Chicken Sandwich",
+    "description": "640 cals",
+    "price": "View item details",
+    "image": "assets/menu-chicken-sandwich.jpg",
+    "available": true
+  },
+  {
+    "name": "3 Piece - Hand-Breaded Chicken Tenders™",
+    "description": "260 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "3 Piece - Spicy Hand-Breaded Chicken Tenders",
+    "description": "270 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "5 Piece - Hand-Breaded Chicken Tenders™",
+    "description": "440 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "5 Piece - Spicy Hand-Breaded Chicken Tenders",
+    "description": "460 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "Spicy Hand-Breaded Chicken Tenders™ Boxes",
+    "description": "920 - 1380 cals",
+    "price": "View item details",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "Big Hot Ham 'N' Cheese™",
+    "description": "450 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Original Hot Ham 'N' Cheese™",
+    "description": "360 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Hand-Breaded Chicken Tender Wraps",
+    "description": "520 - 680 cals",
+    "price": "View item details",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "2 for $5 Tender Wraps",
+    "description": "520 - 680 cals",
+    "price": "View item details",
+    "image": "assets/menu-tenders.jpg",
+    "available": true
+  },
+  {
+    "name": "Original Roast Beef Sandwich",
+    "description": "380 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Big Roast Beef",
+    "description": "530 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Monster Roast Beef",
+    "description": "760 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Cheddar Hash Rounds®",
+    "description": "460 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Sausage Gravy & Cheddar Hash Rounds®",
+    "description": "540 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Chili Cheese Curly Fries",
+    "description": "360 cals",
+    "price": "View item details",
+    "image": "assets/menu-crispy-curls.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Cheddar French Fries",
+    "description": "360 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Cheddar Loaded Crispy Curls",
+    "description": "360 cals",
+    "price": "View item details",
+    "image": "assets/menu-crispy-curls.jpg",
+    "available": true
+  },
+  {
+    "name": "Beer-Battered Onion Rings",
+    "description": "0 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Side of Flame-Grilled Steak",
+    "description": "180 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Cup of Chili",
+    "description": "200 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Side of Gravy",
+    "description": "160 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Side of Cheddar Cheese Sauce",
+    "description": "0 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Biscuit",
+    "description": "440 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Hash Rounds®",
+    "description": "240 - 490 cals",
+    "price": "View item details",
+    "image": "assets/menu-fries.jpg",
+    "available": true
+  },
+  {
+    "name": "Grits",
+    "description": "100 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Hand-Scooped Ice-Cream Shakes™",
+    "description": "690 - 710 cals",
+    "price": "View item details",
+    "image": "assets/menu-vanilla-shake.jpg",
+    "available": true
+  },
+  {
+    "name": "Apple Turnover",
+    "description": "270 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "2 Apple Turnovers",
+    "description": "540 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "Buddy Fruits® Organic Apple Sauce Pouch",
+    "description": "45 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "Hand-Crafted Lemonade",
+    "description": "300 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Hand-Crafted Strawberry Lemonade",
+    "description": "420 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Fountain Drink",
+    "description": "0 - 560 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Teas",
+    "description": "100 - 230 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Dasani® Bottled Water",
+    "description": "0 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Rise and Shine Coffee",
+    "description": "0 cals",
+    "price": "View item details",
+    "image": "assets/menu-coffee.jpg",
+    "available": true
+  },
+  {
+    "name": "Decaf Rise and Shine Coffee",
+    "description": "0 cals",
+    "price": "View item details",
+    "image": "assets/menu-coffee.jpg",
+    "available": true
+  },
+  {
+    "name": "Simply Orange® Juice",
+    "description": "160 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "1% Milk",
+    "description": "90 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "Honest Kids® Appley Ever After® Organic Apple Juice",
+    "description": "35 cals",
+    "price": "View item details",
+    "image": "assets/menu-coke.jpg",
+    "available": true
+  },
+  {
+    "name": "6 Made from Scratch™ Biscuits",
+    "description": "2010 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "12 Made from Scratch™ Biscuits",
+    "description": "4030 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "$5.99 Original Bag",
+    "description": "800 - 1320 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "$6.99 Original Bag",
+    "description": "800 - 1320 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "$7.99 Original Bag",
+    "description": "1070 - 1890 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Cheeseburger",
+    "description": "380 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Double Cheeseburger Combo",
+    "description": "660 - 940 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Double Cheeseburger",
+    "description": "430 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Bacon Double Cheeseburger Combo",
+    "description": "710 - 990 cals",
+    "price": "View item details",
+    "image": "assets/menu-biscuit.jpg",
+    "available": true
+  },
+  {
+    "name": "Hamburger Kid's Meal",
+    "description": "490 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Cheeseburger Kid's Meal",
+    "description": "530 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "2-Piece Hand-Breaded Chicken Tenders Kids Meal",
+    "description": "410 cals",
+    "price": "View item details",
+    "image": "assets/menu-fried-pie.jpg",
+    "available": true
+  },
+  {
+    "name": "Grilled Cheese Sandwich Kid's Meal",
+    "description": "570 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  },
+  {
+    "name": "Hot Dog Kids Meal",
+    "description": "650 cals",
+    "price": "View item details",
+    "image": "assets/menu-burger.jpg",
+    "available": true
+  }
+]

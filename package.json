@@ -1,31 +1,19 @@
 {
-  "name": "hardees_portal",
-  "version": "1.0.0",
-  "main": "index.js",
+  "name": "hardees-website",
+  "version": "1.2.0",
+  "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22.12.0"
+    "node": "22.x"
   },
   "scripts": {
-    "build": "vite build",
-    "dev": "npm run dev:vercel",
-    "dev:vercel": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --run dev:vercel:cli",
-    "dev:vercel:cli": "npx --yes vercel dev --local",
-    "provision:admin": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/provision-admin.js",
-    "check:mongodb": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/check-mongodb.js",
-    "test": "node --test && node tests/validate.mjs"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
-  "devDependencies": {
-    "vite": "^8.3.3"
+    "build": "node --check script.js && node --check \"api/[...path].js\" && node --check lib/db.js && node --check lib/models.js && node --check lib/validation.js && node --test tests/*.test.js",
+    "test": "node --test tests/*.test.js",
+    "dev": "node --env-file-if-exists=.env.local dev-server.js"
   },
   "dependencies": {
-    "bcryptjs": "^3.0.3",
-    "jose": "^6.2.18",
-    "mongoose": "^9.12.3",
-    "zod": "^4.6.7"
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
   }
 }
