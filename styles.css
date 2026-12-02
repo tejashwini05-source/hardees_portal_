@@ -561,3 +561,221 @@ body.modal-open{overflow:hidden;}
 .menu-card:focus-visible { border-top-color: var(--red); }
 .menu-item-backdrop button:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
 .gallery-video-label { display: none !important; }
+
+/* Admin portal and menu availability management */
+.admin-dashboard-panel{width:min(1000px,94vw);max-height:90vh;overflow:auto;background:#fff;border-radius:14px;padding:28px;box-shadow:0 25px 80px #0008}
+.admin-dashboard-header{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;border:0;padding:0;margin:0 0 22px}
+.admin-dashboard-header h2{font:900 38px/1.05 'Barlow Condensed',sans-serif;margin:5px 0 0;color:#111}
+.admin-dashboard-header .modal-close{position:static;flex:0 0 auto;background:#d20a2e;color:#fff}
+.admin-dashboard-brand{display:flex;flex-direction:row;align-items:center;gap:22px;min-width:0}
+.admin-brand-logo{display:block;width:min(230px,34vw);height:auto;max-height:76px;object-fit:contain;flex:0 0 auto}
+.admin-dashboard-brand .eyebrow{margin:0 0 7px}
+@media(max-width:600px){
+  .admin-dashboard-header{gap:12px;margin-bottom:18px}
+  .admin-dashboard-brand{align-items:flex-start;flex-direction:column;gap:8px}
+  .admin-brand-logo{width:min(205px,68vw);max-height:64px}
+  .admin-dashboard-header h2{font-size:30px}
+}
+.admin-dashboard-tabs{display:flex;gap:10px;margin:20px 0}
+.admin-dashboard-tabs button,.admin-management-row button{border:1px solid #ddd;background:#fff;padding:10px 13px;font-size:11px;font-weight:800;cursor:pointer}
+.admin-dashboard-tabs button.active{background:#111;color:#ffc928;border-color:#111}
+.admin-dashboard-actions{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.admin-dashboard-actions p,.admin-tab-content>p{font-size:13px;color:#666;line-height:1.6}
+.admin-management-list{display:grid;gap:8px;margin-top:16px}
+.admin-management-row{display:flex;align-items:center;gap:10px;justify-content:space-between;border:1px solid #eee;border-radius:8px;padding:10px 12px;flex-wrap:wrap}
+.admin-management-row>strong,.admin-management-row>div{flex:1;min-width:160px}
+.admin-management-row small{display:block;color:#777;margin-top:4px}
+.admin-status{font-size:11px;font-weight:800;color:#168044;min-width:85px}
+.menu-unavailable{opacity:.55;filter:grayscale(.8);position:relative}
+.menu-unavailable:after{content:'CURRENTLY UNAVAILABLE';position:absolute;top:12px;left:12px;background:#111;color:#fff;padding:7px 9px;font-size:10px;font-weight:900;letter-spacing:.5px}
+.admin-availability-label{display:flex!important;align-items:center;gap:9px;margin:12px 0!important}
+.admin-availability-label input{width:auto!important}
+.admin-demo-warning{border-top:1px solid #eee;margin:22px 0 0;padding-top:14px;color:#9a5b00;font-size:11px;line-height:1.6}
+.admin-offer-form{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:16px 0}
+.admin-offer-form label{font-size:12px;font-weight:700;align-self:end}
+.admin-offer-form input{width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font:inherit}
+.admin-offer-form button{grid-column:1/-1;justify-self:start}
+.public-offers-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0 34px}
+.public-offer-card{padding:16px;border:1px solid #f0d98d;border-left:4px solid #ffc928;background:#fffaf0;border-radius:8px}
+.public-offer-card h4{margin:0 0 7px;font:800 20px 'Barlow Condensed',sans-serif}
+.public-offer-card p{margin:0 0 7px;color:#555;font-size:12px;line-height:1.5}
+.public-offer-card small{color:#9b6c00;font-size:11px;font-weight:700}
+@media(max-width:600px){.admin-dashboard-panel{padding:18px 14px}.admin-dashboard-header h2{font-size:30px}.admin-offer-form{grid-template-columns:1fr}.admin-offer-form button{grid-column:auto}.admin-management-row{align-items:flex-start}.admin-management-row button{padding:8px;font-size:10px}}
+
+/* Admin-only additions; public layout is unchanged. */
+#admin-menu-search{width:100%;border:1px solid #ddd;padding:10px 12px;margin:6px 0;border-radius:5px;font:inherit}
+#admin-menu-count{font-size:12px;margin:5px 0 10px}
+#admin-menu-initialize{border:1px solid #e6ca73;background:#fff8dc;padding:12px;margin:12px 0;flex-wrap:wrap}
+#admin-dashboard button:disabled,#admin-item-form button:disabled,#admin-menu-toolbar button:disabled{opacity:.5;cursor:not-allowed}
+#admin-item-upload{max-width:100%}
+
+/* Polished Hardee's administrator workspace */
+#admin-dashboard .admin-dashboard-panel{
+  width:min(1080px,94vw);max-height:92vh;overflow:auto;padding:clamp(20px,3vw,34px);
+  color:#f8f8f8;background:#151515;border:1px solid #3a3030;border-top:5px solid #c8102e;
+  border-radius:16px;box-shadow:0 28px 90px #000b;
+}
+#admin-dashboard .admin-dashboard-header{border-bottom:1px solid #393333;padding-bottom:20px;gap:18px}
+#admin-dashboard .admin-dashboard-header .eyebrow{color:#ffc928;font-size:11px;font-weight:900;letter-spacing:2.2px;margin:0 0 9px}
+#admin-dashboard .admin-dashboard-header h2{color:#fff;font:900 clamp(27px,4vw,40px)/1.05 'Barlow Condensed',Impact,sans-serif;letter-spacing:.2px}
+#admin-dashboard .admin-dashboard-header h2 span{color:#ffc928}
+#admin-dashboard .admin-dashboard-header .modal-close{background:#c8102e;color:#fff;border-radius:8px;width:38px;height:38px;flex:0 0 38px}
+#admin-dashboard .admin-session-actions{display:flex;justify-content:flex-end;align-items:center;gap:9px;margin:16px 0 22px}
+#admin-dashboard .admin-session-actions button{min-height:32px;padding:7px 13px;border:1px solid #514444;border-radius:6px;background:#262222;color:#fff;font-size:10px;font-weight:900;letter-spacing:.7px;line-height:1;cursor:pointer}
+#admin-dashboard .admin-session-actions #admin-refresh{border-color:#ffc928;color:#ffc928}
+#admin-dashboard .admin-session-actions #admin-logout{background:#c8102e;border-color:#c8102e;color:#fff}
+#admin-dashboard .admin-session-actions button:hover{filter:brightness(1.12);transform:translateY(-1px)}
+#admin-dashboard .admin-dashboard-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding-bottom:14px;border-bottom:1px solid #393333}
+#admin-dashboard .admin-dashboard-tabs button{border:1px solid #494141;border-radius:7px;background:#242020;color:#e8e8e8;padding:11px 16px;font-size:10px;letter-spacing:.55px}
+#admin-dashboard .admin-dashboard-tabs button.active{background:#ffc928;color:#171717;border-color:#ffc928}
+#admin-dashboard .admin-tab-content{color:#f1eeee}
+#admin-dashboard .admin-tab-content>p,#admin-dashboard .admin-dashboard-actions p{color:#c2baba}
+#admin-dashboard label{color:#f1eeee}
+#admin-dashboard #admin-menu-search,#admin-dashboard .admin-offer-form input{background:#211e1e;color:#fff;border:1px solid #514747;border-radius:7px}
+#admin-dashboard .admin-management-row{background:#201d1d;border-color:#403838;border-radius:9px;color:#fff}
+#admin-dashboard .admin-management-row small{color:#c0b7b7}
+#admin-dashboard .admin-management-row button{border-radius:5px;background:#ffc928;border-color:#ffc928;color:#171717}
+#admin-dashboard .admin-status{color:#ffc928}
+#admin-dashboard .admin-demo-warning{border-color:#514747;color:#ffc928}
+#admin-dashboard .admin-add-button{border-radius:6px}
+@media(max-width:600px){
+ #admin-dashboard .admin-dashboard-panel{width:96vw;max-height:94vh;padding:19px 14px;border-radius:12px}
+ #admin-dashboard .admin-dashboard-header h2{font-size:27px}
+ #admin-dashboard .admin-session-actions{justify-content:flex-start;margin:14px 0 18px}
+ #admin-dashboard .admin-session-actions button{padding:7px 11px;font-size:9px}
+ #admin-dashboard .admin-dashboard-tabs{gap:6px}
+ #admin-dashboard .admin-dashboard-tabs button{flex:1;padding:10px 7px;font-size:9px}
+}
+
+
+/* Light, clean administrator portal theme */
+#admin-dashboard .admin-dashboard-panel{
+  color:#242424;background:#fff;border:1px solid #e8e8e8;border-top:5px solid #c8102e;
+  box-shadow:0 24px 70px #0003;
+}
+#admin-dashboard .admin-dashboard-header{border-bottom-color:#e9e9e9}
+#admin-dashboard .admin-dashboard-header .eyebrow{color:#c8102e}
+#admin-dashboard .admin-dashboard-header h2{color:#222;text-transform:none}
+#admin-dashboard .admin-dashboard-header h2 span{color:#c8102e}
+/* Keep the complete personalized welcome heading black. */
+#admin-dashboard .admin-dashboard-header h2,#admin-dashboard .admin-dashboard-header h2 span{color:#000!important}
+#admin-dashboard .admin-dashboard-header .modal-close{background:#c8102e;color:#fff}
+#admin-dashboard .admin-dashboard-tabs{border-bottom-color:#e9e9e9}
+#admin-dashboard .admin-dashboard-tabs button{background:#f7f7f7;border-color:#dedede;color:#292929}
+#admin-dashboard .admin-dashboard-tabs button.active{background:#ffc928;border-color:#e5b400;color:#171717}
+#admin-dashboard .admin-tab-content{color:#292929}
+#admin-dashboard .admin-tab-content>p,#admin-dashboard .admin-dashboard-actions p{color:#666}
+#admin-dashboard label{color:#292929}
+#admin-dashboard #admin-menu-search,#admin-dashboard .admin-offer-form input{background:#fff;color:#222;border:1px solid #d8d8d8}
+#admin-dashboard .admin-management-row{background:transparent;border:0;border-bottom:1px solid #ededed;border-radius:0;color:#222;padding:12px 4px}
+#admin-dashboard .admin-management-row small{color:#777}
+#admin-dashboard .admin-management-row button{background:#ffc928;border-color:#e5b400;color:#171717}
+#admin-dashboard .admin-status{display:inline-block;min-width:0;padding:0;margin:0;border:0;border-radius:0;background:transparent;box-shadow:none;font-size:12px;font-weight:800}
+#admin-dashboard .admin-status.is-available{color:#168044}
+#admin-dashboard .admin-status.is-unavailable{color:#c8102e}
+#admin-dashboard .admin-demo-warning{border-color:#e9e9e9;color:#8a6200}
+#admin-dashboard .admin-session-actions button{background:#f4f4f4;color:#222;border-color:#ddd}
+#admin-dashboard .admin-session-actions #admin-refresh{background:#ffc928;color:#171717;border-color:#e5b400}
+#admin-dashboard .admin-session-actions #admin-logout{background:#c8102e;color:#fff;border-color:#c8102e}
+
+
+/* Hardee's logo on team login and admin control center */
+.login-brand-logo{display:block;width:min(250px,78%);height:auto;max-height:82px;object-fit:contain;margin:0 auto 18px}
+.admin-dashboard-brand{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.admin-brand-logo{display:block;width:min(250px,100%);height:auto;max-height:76px;object-fit:contain}
+.admin-dashboard-brand .eyebrow{margin:0}
+@media(max-width:600px){.login-brand-logo{width:min(220px,75%)}.admin-brand-logo{width:min(210px,85%)}}
+
+
+/* Final requested alignment refinements: admin header, action row and sign-in logo */
+#admin-dashboard .admin-dashboard-header{
+  border-bottom:0!important;
+  padding-bottom:0!important;
+  margin-bottom:14px!important;
+}
+#admin-dashboard .admin-dashboard-brand{
+  gap:7px!important;
+}
+#admin-dashboard .admin-dashboard-header .eyebrow{
+  margin:0 0 3px!important;
+}
+#admin-dashboard .admin-dashboard-header h2{
+  margin:0!important;
+}
+#admin-dashboard .admin-dashboard-panel{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-content:start;
+  column-gap:16px;
+}
+#admin-dashboard .admin-dashboard-header{
+  grid-column:1 / -1;
+}
+#admin-dashboard .admin-dashboard-tabs{
+  grid-column:1;
+  grid-row:2;
+  align-self:center;
+  display:flex;
+  flex-wrap:nowrap;
+  gap:8px;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  min-width:0;
+}
+#admin-dashboard .admin-dashboard-tabs button{
+  white-space:nowrap;
+}
+#admin-dashboard .admin-session-actions{
+  grid-column:2;
+  grid-row:2;
+  align-self:center;
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  flex-wrap:nowrap;
+  gap:9px;
+  margin:0!important;
+}
+#admin-dashboard .admin-tab-content{
+  grid-column:1 / -1;
+  grid-row:3;
+  margin-top:22px;
+}
+.login-brand-logo{
+  width:min(190px,68%)!important;
+  max-height:66px!important;
+  margin:0 auto 14px!important;
+}
+@media(max-width:760px){
+  #admin-dashboard .admin-dashboard-panel{
+    grid-template-columns:minmax(0,1fr);
+    row-gap:12px;
+  }
+  #admin-dashboard .admin-dashboard-header{grid-column:1;grid-row:1}
+  #admin-dashboard .admin-dashboard-tabs{
+    grid-column:1;grid-row:2;
+    flex-wrap:wrap;
+  }
+  #admin-dashboard .admin-session-actions{
+    grid-column:1;grid-row:3;
+    justify-content:flex-end;
+  }
+  #admin-dashboard .admin-tab-content{
+    grid-column:1;grid-row:4;
+    margin-top:8px;
+  }
+  .login-brand-logo{
+    width:min(170px,62%)!important;
+    max-height:58px!important;
+  }
+}
+
+
+/* Keep View More consistently compact across desktop and mobile button rules. */
+#view-more.view-more{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:auto!important;min-width:0!important;max-width:max-content!important;min-height:30px!important;height:30px!important;padding:5px 12px!important;font-size:10px!important;line-height:1!important;letter-spacing:.5px!important;margin:22px auto 0!important;border-radius:3px!important}
+
+/* Stable responsive map frame for the Google Maps embed. */
+.location-section .map-frame{position:relative;width:100%;height:410px;min-height:280px;overflow:hidden;border-radius:4px;background:#f1f1f1}
+.location-section .map-frame iframe{display:block;width:100%;height:100%;min-height:280px;border:0}
+@media(max-width:560px){.location-section .map-frame{height:310px;min-height:280px}}
