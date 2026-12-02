@@ -1,0 +1,19 @@
+{
+  "name": "hardees-website",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "node --check script.js && node --check \"api/[...path].js\" && node --check lib/db.js && node --check lib/models.js && node --check lib/validation.js && node --test tests/*.test.js",
+    "test": "node --test tests/*.test.js",
+    "dev": "node --env-file-if-exists=.env.local dev-server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  }
+}
