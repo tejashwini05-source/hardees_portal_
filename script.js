@@ -138,7 +138,7 @@ async function apiRequest(path, options = {}) {
 function setAdmin(active, username = '') {
   isMenuAdmin = active;
   const welcomeName = document.getElementById('admin-dashboard-name');
-  if (welcomeName) welcomeName.textContent = active ? 'Tejaswini' : 'Admin';
+  if (welcomeName) welcomeName.textContent = 'Admin';
   document.getElementById('admin-menu-toolbar').classList.toggle('hidden', !active);
   document.querySelectorAll('[data-open-login]').forEach(el => {el.textContent=active?'ADMIN PORTAL':(el.tagName==='A'?'Login':'LOGIN');});
   document.querySelectorAll('.admin-item-actions').forEach(el=>el.classList.toggle('hidden',!active||!menuInitialized));
